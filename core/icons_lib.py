@@ -196,7 +196,13 @@ def sync_bundled_icons(log=None) -> list:
     src_dir = bundled_icons_dir()
     if src_dir is None:
         return []
-    dst_dir = paths.icons_dir()
+    # 打包版：内置图标必须补到 EXE 旁边的 icons\（不能写回 _MEIPASS）
+    # 否则收益条 HTML 里的 ../icons/xxx.png 找不到图 → 显示破图
+    import sys as _sys
+    if getattr(_sys, "frozen", False):
+        dst_dir = paths.app_dir() / "icons"
+    else:
+        dst_dir = paths.icons_dir()
     dst_dir.mkdir(parents=True, exist_ok=True)
     done = []
     for p in _iter_png(src_dir):
