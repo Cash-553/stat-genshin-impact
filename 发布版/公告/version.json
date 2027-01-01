@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "notes": "· 全新 1.0.0 版本",
+  "notes": "· 重构版本：新增击杀记录、注入识别、统计条 HTML 主题等",
   "url_github": "https://github.com/Cash-553/stat-genshin-impact/releases",
   "url_gitee": "https://gitee.com/Cash553/stat-genshin-impact/releases",
   "update": {
