@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin:0; padding:0; background: transparent; }
+  body { font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+         -webkit-user-select:none; user-select:none; cursor:move; }
+  /* 原来的默认统计条（照旧目录 data/bar_items.json + 预览图）：
+     三张 96×96 圆角卡片（#141418 / 59% 不透明），图标 46px 在上、
+     数值 17px 粗体 #F0F0F0 在下；卡片间距 8、窗口留白 10、透明底 */
+  .bar { display:flex; align-items:center; gap:8px; padding:10px;
+         background: transparent; width:max-content; }
+  .item { flex:0 0 96px; width:96px; min-width:96px; height:96px;
+          box-sizing:border-box; border-radius:12px;
+          background: rgba(20,20,24,0.588); padding:8px;
+          display:flex; flex-direction:column; align-items:center;
+          justify-content:center; gap:4px; }
+  .item img { width:46px; height:46px; object-fit:contain; display:block; }
+  .v { font-size:17px; font-weight:700; color:#F0F0F0; line-height:1;
+       font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="item"><img src="../icons/_bar_slot1.png" alt=""><div class="v" id="mora">0</div></div>
+    <div class="item"><img src="../icons/_bar_slot2.png" alt=""><div class="v" id="materials">0</div></div>
+    <div class="item"><img src="../icons/_bar_slot3.png" alt=""><div class="v" id="artifact">0</div></div>
+  </div>
+  <script>
+    function fmt(n){ return (Number(n) || 0).toLocaleString('en-US'); }
+    function render(d){
+      if (!d) return;
+      ['mora','materials','artifact'].forEach(function(k){
+        var el = document.getElementById(k);
+        if (el) el.textContent = fmt(d[k]);
+      });
+    }
+    window.onStatgiData = render;
+    document.addEventListener('statgi-data', function(e){ render(e.detail); });
+    if (window.STATGI) render(window.STATGI);
+  </script>
+</body>
+</html>

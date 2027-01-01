@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "notes": "· 全新 1.0.0 版本",
+  "url_github": "https://github.com/Cash-553/stat-genshin-impact/releases",
+  "url_gitee": "https://gitee.com/Cash553/stat-genshin-impact/releases",
+  "update": {
+    "size": 244549453,
+    "sha256": "2b0e1830b9d6daca379896108a8778ec41914f695c393f34c1d28898963660d0",
+    "sources": [
+      {
+        "label": "Gitee（国内快）",
+        "parts": [
+          "https://gitee.com/Cash553/stat-genshin-impact/releases/download/v1.0.0/StatGI_v1.0.0.part1",
+          "https://gitee.com/Cash553/stat-genshin-impact/releases/download/v1.0.0/StatGI_v1.0.0.part2",
+          "https://gitee.com/Cash553/stat-genshin-impact/releases/download/v1.0.0/StatGI_v1.0.0.part3"
+        ]
+      },
+      {
+        "label": "GitHub",
+        "parts": [
+          "https://github.com/Cash-553/stat-genshin-impact/releases/download/v1.0.0/StatGI_v1.0.0.zip"
+        ]
+      }
+    ]
+  }
+}

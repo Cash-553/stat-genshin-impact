@@ -1,0 +1,7 @@
+{
+  "contract": 1,
+  "version": "1.0",
+  "name": "精确模式",
+  "launch": "GenshinTrackerLauncher.exe",
+  "notes": "内置的精确模式模块（GenshinTracker）"
+}

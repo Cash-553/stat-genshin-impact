@@ -1,0 +1,25 @@
+# StatGI（新版）运行依赖
+# 安装：pip install -r requirements.txt
+
+# ---------- 界面 ----------
+PySide6>=6.6
+PySide6-Fluent-Widgets>=1.5   # 开源控件库（开关/卡片/弹窗等）
+pyqtgraph>=0.13               # 柱状图（替代手搓）
+
+# ---------- 屏幕捕捉 ----------
+mss>=10.0
+
+# ---------- 图像处理 ----------
+pillow>=10.0
+numpy>=1.24
+opencv-python-headless>=4.8
+
+# ---------- 文字识别（离线中文 OCR，不需要 GPU） ----------
+rapidocr-onnxruntime>=1.2.3
+onnxruntime>=1.16
+
+# ---------- 直播接口 ----------
+flask>=3.0
+
+# ---------- 打包 ----------
+pyinstaller>=6.0

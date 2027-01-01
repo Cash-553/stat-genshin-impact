@@ -1,0 +1,35 @@
+# 个人数据 / 运行时数据
+/data/
+/config/
+/日志/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包产物
+build/
+build_updater/
+dist/
+dist_updater/
+*.spec
+!StatGI.spec
+
+# 发布大文件（公告 json 要进仓库）
+发布版/发布/
+发布版/公告/更新包分卷/
+*.log
+
+# 精确模式模块的个人运行痕迹（模块本体要进仓库）
+modules/精确模式/captures/
+modules/精确模式/.statgi_pid
+modules/精确模式/.statgi_launch.json
+modules/精确模式/.statgi_module.json
+modules/精确模式/.statgi_headless_launch.ps1
+modules/精确模式/launcher-path.txt
+modules/精确模式/Launcher.log
+
+# 系统文件
+Thumbs.db
+Desktop.ini
